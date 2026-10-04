@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio de Jesús López — Desarrollador Web Frontend">
+  <meta name="description" content="Portfolio de Jesús López — Desarrollador Web Fullstack">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -30,7 +30,8 @@
       <ul class="nav-links" id="nav-menu">
         <li><a href="/">Inicio</a></li>
         <li><a href="/projects/">Proyectos</a></li>
-        <li><a href="/exercises/">Ejercicios</a></li>
+        <li><a href="/agency/">Propus</a></li>
+        <!-- <li><a href="/exercises/">Ejercicios</a></li> -->
         <li><a href="https://github.com/jesuslj0" target="_blank" rel="noopener">GitHub ↗</a></li>
       </ul>
     </div>
@@ -52,7 +53,7 @@
         </p>
         <div class="btn-group">
           <a href="/projects/" class="btn btn-primary">Ver proyectos</a>
-          <a href="/exercises/" class="btn btn-ghost">Ejercicios</a>
+          <!-- <a href="/exercises/" class="btn btn-ghost">Ejercicios</a> -->
         </div>
       </div>
     </section>
@@ -61,15 +62,77 @@
       <h2 class="section-title">Sobre mí</h2>
       <div class="about-text">
         <p>
-          Soy desarrollador web en formación, especializado en el backend con Django y frontend con JS o React. Empecé con los fundamentos de HTML y CSS, pasé por JavaScript vanilla y ahora trabajo con templates de Django, React y Astro. Me interesa que las cosas no solo funcionen, sino que también se vean y se sientan bien.
+          Soy <span class="inline-hl">desarrollador web</span> especializado en el backend con Django y frontend con JS o React. Empecé con los fundamentos de HTML y CSS, pasé por JavaScript vanilla y ahora trabajo con templates de Django, React y Astro. 
+          Me interesa que las cosas no solo funcionen, sino que también que sean intuitivas para el usuario y se vean modernas y cuidadas. 
         </p>
         <p>
-          Fuera del código me gusta el diseño de interfaces y entender por qué ciertas decisiones de UX funcionan mejor que otras. Este sitio es mi espacio para mostrar lo que voy construyendo. Espero que te guste!
+          Fuera del código me gusta el <span class="inline-hl">diseño de interfaces</span> y entender por qué ciertas decisiones de UX funcionan mejor que otras. Este sitio es mi espacio para mostrar lo que voy construyendo. Espero que te guste!
         </p>
         <p>
-          También utilizo la IA para desarrollar, mejorar y optimizar mis proyectos. Mis principales herramientas son Claude Code, ChatGPT y Windsurf para Visual Studio Code.
-          Estoy experimentando con sistemas automatizados y agentes en N8N para mejorar y ahorrar tiempo a empresas en tareas repetitivas o de atención al cliente.
+          También utilizo la <span class="inline-hl">inteligencia artificial</span> para desarrollar, mejorar y optimizar mis proyectos. Mis principales herramientas son Claude Code, ChatGPT y Windsurf para Visual Studio Code.
+          Estoy experimentando con <span class="inline-hl">sistemas automatizados</span> y <span class="inline-hl">agentes IA</span> en N8N para mejorar y ahorrar tiempo a empresas en tareas repetitivas o de atención al cliente.
         </p>
+      </div>
+    </div>
+
+    <div class="section projects">
+      <h2 class="section-title">Proyectos destacados</h2>
+      <p class="section-intro">
+        Estas son mis mejores creaciones; algunos personales y otros profesionales, recientemente actualizados. 
+        Todos basados en <span class="inline-hl">Django</span> (Python), mi software preferido para aplicaciones web potentes, pero escalables y sencillas de mantener.
+      </p>
+
+      <div class="project-container">
+        <div class="project-header"><h2>AutoClinic</h2><a href="https://autoclinic.space" class="btn btn-primary">Visitar ↗</a> <a href="https://propus.ink/proyectos/agente-whatsapp" class="btn btn-secondary">Más info</a></div>
+        <img src="./assets/img/projects/autoclinic/dashboard-autoclinic.png" alt="Dashboard de AutoClinic" class="project-frontpage" loading="lazy"/>
+        <div class="tech-list">
+          <!-- Backend -->
+          <span class="tech-chip">Python</span>
+          <span class="tech-chip">Django 5 / DRF</span>
+          <span class="tech-chip">django-filter</span>
+          <span class="tech-chip">Django Channels</span>
+          <span class="tech-chip">Daphne (ASGI)</span>
+          <span class="tech-chip">WebSockets</span>
+
+          <!-- Datos y tareas -->
+          <span class="tech-chip">PostgreSQL</span>
+          <span class="tech-chip">Redis</span>
+          <span class="tech-chip">Celery</span>
+
+          <!-- Almacenamiento -->
+          <span class="tech-chip">Cloudflare R2</span>
+
+          <!-- Front-end -->
+          <span class="tech-chip">Tailwind CSS</span>
+          <span class="tech-chip">Alpine.js</span>
+          <span class="tech-chip">HTMX</span>
+
+          <!-- Integraciones -->
+          <span class="tech-chip">n8n</span>
+          <span class="tech-chip">WhatsApp Cloud API</span>
+
+          <!-- Infraestructura y pruebas -->
+          <span class="tech-chip">Docker Compose</span>
+        </div>
+        <p class="project-description"><span class="inline-hl">CRM para podologías</span> y clínicas privadas con <span class="inline-hl">Agente de Whatsapp</span> integrado para proporcionar información, gestionar citas y atender a pacientes las 24h.</p> 
+      </div>
+
+      <div class="project-container">
+        <div class="project-header"><h2>FacturIA</h2><a href="https://facturia.xyz" class="btn btn-primary">Visitar ↗</a> <a href="https://propus.ink/proyectos/facturia" class="btn btn-secondary">Más info</a></div>
+        <img src="./assets/img/projects/facturia/dashboard-facturia.png" alt="Dashboard de FacturIA" class="project-frontpage" loading="lazy"/>
+        <div class="tech-list">
+          <span class="tech-chip">Python 3.12</span>
+          <span class="tech-chip">Django 6 / DRF</span>
+          <span class="tech-chip">PostgreSQL</span>
+          <span class="tech-chip">WeasyPrint</span>
+          <span class="tech-chip">openpyxl</span>
+          <span class="tech-chip">Gunicorn</span>
+          <span class="tech-chip">Docker</span>
+          <span class="tech-chip">JavaScript</span>
+        </div>
+        <p class="project-description">Sistema multi-tenant de <span class="inline-hl">gestión de facturas</span> con ingesta por API y <span class="inline-hl">OCR</span>,
+        flujo de aprobación automático/manual, <span class="inline-hl">métricas y exportación</span> a PDF,
+        Excel y CSV.</p>
       </div>
     </div>
 
@@ -112,5 +175,6 @@
   </div>
 
   <script src="/assets/js/nav.js" defer></script>
+  <script src="/assets/js/marquee.js" defer></script>
 </body>
 </html>
